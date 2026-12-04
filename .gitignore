@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Generated test reports and failure screenshots
+reports/cucumber-report.html
+reports/screenshots/*.png
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,24 @@
+{
+  "name": "automation-exercise-playwright-cucumber",
+  "version": "1.0.0",
+  "description": "Beginner-friendly E2E BDD test automation project for Automation Exercise using JavaScript, Playwright, and Cucumber.js",
+  "scripts": {
+    "test": "cucumber-js",
+    "test:headed": "cucumber-js --profile headed",
+    "test:smoke": "cucumber-js --tags @smoke"
+  },
+  "keywords": [
+    "playwright",
+    "cucumber",
+    "bdd",
+    "qa-automation",
+    "page-object-model",
+    "javascript"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.2"
+  }
+}
